@@ -121,3 +121,5 @@ For questions or support, please contact the development team.
 ## Security
 
 ⚠️ Ensure you never commit API keys or credentials. Store all secrets in a `.env` file and keep it in `.gitignore`. Use placeholder values in any shared `.env.example`.# CampusConnect_recruitment_software
+
+readme updated
